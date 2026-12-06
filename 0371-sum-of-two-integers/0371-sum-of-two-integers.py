@@ -1,11 +1,18 @@
 class Solution(object):
     def getSum(self, a, b):
-        MASK = 0xFFFFFFFF
-        MAX_INT = 0x7FFFFFFF
+        """
+        :type a: int
+        :type b: int
+        :rtype: int
+        """
+        mask = 0xFFFFFFFF
 
         while b != 0:
-            carry = (a & b) & MASK
-            a = (a ^ b) & MASK
-            b = (carry << 1) & MASK
+            carry = (a & b) << 1
+            a = (a ^ b) & mask
+            b = carry & mask
 
-        return a if a <= MAX_INT else ~(a ^ MASK)
+        if a <= 0x7FFFFFFF:
+            return a
+        else:
+            return ~(a ^ mask)
