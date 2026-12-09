@@ -729,6 +729,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0180-consecutive-numbers](https://github.com/jahnavimidde/Leetcode_practice/tree/master/0180-consecutive-numbers) |
 | [0610-triangle-judgement](https://github.com/jahnavimidde/Leetcode_practice/tree/master/0610-triangle-judgement) |
 | [1164-product-price-at-a-given-date](https://github.com/jahnavimidde/Leetcode_practice/tree/master/1164-product-price-at-a-given-date) |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/jahnavimidde/Leetcode_practice/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1341-movie-rating](https://github.com/jahnavimidde/Leetcode_practice/tree/master/1341-movie-rating) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/jahnavimidde/Leetcode_practice/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1789-primary-department-for-each-employee](https://github.com/jahnavimidde/Leetcode_practice/tree/master/1789-primary-department-for-each-employee) |
